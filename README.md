@@ -2,7 +2,7 @@
 
 By Dylan Ireland, December 2026. Not peer reviewed. Corrections are welcome: please open an issue.
 
-<!-- paper: add the Hexagon link here -->
+The paper is on Hexagon: [hexagon:2612.07623](https://hexagonmath.org/2612.07623).
 
 In 2002 V. Bolotnikov, C.-K. Li, P. R. Meade, C. Mehl and L. Rodman studied a figure in space that belongs to a matrix, its shell. They
 conjectured that it has no dents and only flat sides whenever the matrix is "normal" in a certain sense [1]. The paper in this repository,
