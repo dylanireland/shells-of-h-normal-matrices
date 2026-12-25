@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The shell of an H-normal matrix is convex with polyhedral closure"
+type: software
+authors:
+  - family-names: Ireland
+    given-names: Dylan
+version: 1.0.0
+date-released: 2026-12-24
+license: MIT
+abstract: >-
+  In 2002 Bolotnikov, Li, Meade, Mehl and Rodman conjectured that for every Hermitian matrix H and every
+  H-normal matrix A the shell of A with respect to H, a generalization of the Davis-Wielandt shell, is convex
+  and has a polyhedral closure. This repository has a paper that proves the conjecture and two programs that
+  test it on examples. Not peer reviewed. The programs and the data are under the MIT License. The paper and
+  the text are under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+keywords:
+  - numerical range
+  - Davis-Wielandt shell
+  - indefinite inner product
+  - H-normal matrix
